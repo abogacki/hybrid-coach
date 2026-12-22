@@ -23,7 +23,7 @@ Also inside:
 In Claude Code:
 
 ```
-/plugin marketplace add abogacki/hybrid-athlete-coach-skill
+/plugin marketplace add abogacki/hybrid-coach
 /plugin install hybrid-coach@hybrid-coach
 ```
 
