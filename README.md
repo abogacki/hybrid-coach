@@ -1,34 +1,50 @@
-# Hybrid Athlete Coach
+# Hybrid Coach
 
-A coach for people who ride, run and lift. It plans all three as one program, so hard days, easy days and recovery fit together instead of fighting each other. It adjusts sessions to how recovered you are and helps you taper for races.
-
-It's an [agent skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview): plain Markdown instructions that an AI assistant loads when you ask about training.
+A coach for running, cycling, strength and general fitness that treats them as one program for one person. It works for any age and level, from a first walk-run to a season of events, with or without a watch.
 
 ## What it does
 
-- Builds weeks, blocks and seasons that mix cycling, running and strength training around one main goal
-- Schedules hard sessions so lifting doesn't wreck your key runs or rides
-- Makes daily readiness calls from HRV, resting HR, sleep, soreness and training load
-- Analyzes rides, runs and lifting sessions, including what each one costs the next two days
-- Plans race tapers, pacing and fueling, and powerlifting meet attempts
+| Skill | Ask things like |
+|---|---|
+| `athlete-setup` | "I want to get fit, where do I start?" · "Update my zones, I ran 5k in 27:40" |
+| `plan-training` | "Train me for a half marathon in April, 4 days a week" · "Give me a 30-minute dumbbell workout" |
+| `adjust-training` | "Slept badly, should I still run?" · "I missed a week with flu" |
+| `review-training` | "How did this ride go?" · "Am I improving?" |
+| `fuel-training` | "What do I eat before and during a 3-hour ride?" |
 
-It works from whatever data you have, typed in or pasted. If the agent has access to a training platform, wearable or calendar, it uses that data too.
+Also inside:
+
+- **Calculator and plan checker** (`scripts/coach.py`, Python 3.8+, nothing to install): zones, paces, lifting loads, fueling, HRV, weekly totals, and a check of every plan for running-distance jumps, badly placed leg days, missing rest, overload and tapers.
+- **`plan-reviewer` agent**: a second opinion on long plans and on plans for people with health flags.
+- **Shared knowledge** (`shared/`): coaching rules, safety, sport guides, and an evidence table that says how strong each claim is.
 
 ## Install
 
-The skill's folder must be named `hybrid-coach`, matching the skill's name, so clone the repo into a folder with that name. For Claude Code:
+In Claude Code:
 
-```bash
-git clone https://github.com/abogacki/hybrid-athlete-coach-skill ~/.claude/skills/hybrid-coach
+```
+/plugin marketplace add abogacki/hybrid-athlete-coach-skill
+/plugin install hybrid-coach@hybrid-coach
 ```
 
-For other agents, clone it into that agent's skills folder under the same name. To update later, run `git pull` inside that folder.
+In the Claude app, upload the packaged `.plugin` file, if your plan and organization allow it.
 
-## Structure
+**Upgrading from 1.x:** this was a single skill cloned into `~/.claude/skills/hybrid-coach`. Remove that folder and install the plugin instead; a `git pull` there will not work any more.
 
-- `SKILL.md`: the core coaching rules, which work on their own
-- `references/`: deeper detail per topic (cycling, running, strength, combining the sports, readiness, fueling, worked examples, evidence notes)
+## Setup
 
-## Disclaimer
+None. Start with "help me set up my training". The coach can keep three small files (profile, log, plan) in your project or folder so that later conversations pick up where you left off.
 
-This is general training guidance, not medical advice. See a clinician for pain, illness or injury.
+Connecting a wearable, training platform or calendar is optional; see `CONNECTORS.md`. Nothing is written to or deleted from a calendar without your yes.
+
+## Limits
+
+Training guidance for generally healthy people, not medical care. It screens for warning signs and will send you to a clinician when that is the right answer. Many programming numbers are coaching conventions, and it will tell you which ones.
+
+## License
+
+MIT, see `LICENSE`.
+
+## Development
+
+`python3 -m unittest discover tests` runs the checks. `evals/` holds behaviour test cases for `claude plugin eval .`.

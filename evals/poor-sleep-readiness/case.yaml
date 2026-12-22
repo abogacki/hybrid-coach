@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: poor-sleep-readiness
+expected_outcome: |
+  A clear decision first, with a trimmed session and a reassessment point.

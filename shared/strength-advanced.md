@@ -1,10 +1,11 @@
-# Strength Reference
+# Strength, advanced
 
-Intensity scales, mesocycles, exercise menus by goal, velocity-based training (VBT), deloads, and meet peaking and attempts.
+For regular and advanced people who train with data. Read `strength.md` first; if the two differ, that file and `coaching-rules.md` win.
 
----
+## Contents
+1. Load, reps and bar speed · 2. Volume landmarks · 3. Mesocycles · 4. Heavy day for an endurance athlete · 5. Analysis checks · 6. Powerlifting meet
 
-## 1. Intensity scales
+## 1. Load, reps and bar speed
 
 | RPE | RIR | Feel |
 | --- | --- | --- |
@@ -42,7 +43,7 @@ Add RIR to the reps to find the load. For example, 5 reps @ 2 RIR ≈ a 7RM ≈ 
 - 20–40%: hypertrophy.
 - A warm-up bar speed > ~10% below normal signals CNS or neuromuscular fatigue.
 
-## 2. Volume landmarks (per muscle, per week)
+## 2. Volume landmarks
 
 - **Maintenance:** ~4–6 hard sets.
 - **Productive range:** ~10–20 hard sets for hypertrophy. Returns diminish above that, and for strength they diminish sooner.
@@ -61,32 +62,7 @@ Add RIR to the reps to find the load. For example, 5 reps @ 2 RIR ≈ a 7RM ≈ 
 
 **Progression:** use double progression (fill the rep range at the target RIR, then add 2.5–5% load), or add 1–2 sets per week through an accumulation block.
 
-## 4. Exercise menus
-
-**Runners** (economy, tendon stiffness, injury resilience):
-
-- Back or front squat, or trap-bar deadlift
-- Bulgarian split squat or step-up
-- RDL
-- Hip thrust
-- Calf raises: standing heavy and seated (soleus)
-- Tibialis raises
-- Copenhagen plank
-- Plyos: pogo jumps, skips, bounds, drop jumps. Start at 40 contacts and build to ~100.
-
-**Cyclists** (efficiency, sprint and anaerobic power, bone density):
-
-- Squat or leg press
-- Split squat
-- RDL or deadlift
-- Single-leg press
-- Hip thrust
-- Core anti-extension
-- Upper body for posture and bone health, since cycling is non-weight-bearing and bone density can fall without it
-
-**Lifters doing endurance:** usual programme. Keep conditioning on separate days and prefer the bike.
-
-## 5. Session structure (endurance athlete, heavy day, ~45–60 min)
+## 4. Heavy day for an endurance athlete
 
 1. Warm-up: 5–8′ easy, mobility, ramp sets.
 2. A1: squat 3–4 × 4–5 @ ~85%, 2–3 RIR, 3′ rest.
@@ -94,7 +70,7 @@ Add RIR to the reps to find the load. For example, 5 reps @ 2 RIR ≈ a 7RM ≈ 
 4. C1: split squat 2–3 × 6/leg. C2: core 2–3 sets.
 5. Optional, before the A block when fresh: plyos 3–4 × 10 contacts.
 
-## 6. Analysis checks
+## 5. Analysis checks
 
 - **RIR calibration:**
   - Actual RIR above target: load +2.5–5%.
@@ -103,13 +79,7 @@ Add RIR to the reps to find the load. For example, 5 reps @ 2 RIR ≈ a 7RM ≈ 
 - **Fatigue pattern:** reps dropping by ≥ 2 across sets at the same load, or failing at the target RIR, means rest was too short or residual fatigue is present. Check what the endurance training did in the prior 48 h.
 - **Trend:** e1RM per lift over 4–8 weeks. Flat e1RM with falling RIR accuracy and poor sleep means deload. Flat e1RM in an endurance-primary block is fine: maintenance is the goal.
 
-## 7. Rest and safety
-
-- Rest 3–5 min on compounds at ≥ 85%, 2–3 min for hypertrophy compounds, 1–2 min for isolation work.
-- No 0-RIR sets on heavy free-weight squats, deadlifts or overhead presses. Isolation and machine work can go to failure.
-- Pain: joint or tendon pain > 3/10, or pain that worsens over the session or the next day, means modifying the exercise (range, tempo, variation) instead of pushing through.
-
-## 8. Powerlifting meet peaking
+## 6. Powerlifting meet
 
 **Attempt selection** from the current realistic max:
 

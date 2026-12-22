@@ -1,20 +1,11 @@
-# Cycling Reference
+# Cycling, advanced
 
-Power and HR zones, Performance Management Chart (PMC) metrics, workout library, pacing and the bike taper.
+For regular and advanced people who train with data. Read `cycling.md` first; if the two differ, that file and `coaching-rules.md` win.
 
----
+## Contents
+1. Zones and cadence · 2. Metrics · 3. Analysis passes · 4. Workout library · 5. Intensity distribution · 6. Periodization · 7. Pacing · 8. Event priority and taper
 
-## 1. Anchors
-
-- **FTP:** ~1-h maximal quasi-steady power. Estimate it with:
-  - 20-min test × 0.95
-  - ramp test × ~0.75 (overestimates FTP for anaerobic riders)
-  - a **modeled FTP** (eFTP/mFTP) fitted to the power-duration curve by training software. Prefer this once it is fed by recent maximal efforts.
-- **W' (anaerobic work capacity):** ~10–35 kJ. Determines how many and how big the surges above FTP can be.
-- **Pmax:** 1-s peak power. **W/kg** is decisive on climbs.
-- **Retest** every 6–8 weeks, or when compliance data suggests drift. Sustained IF > 1.05 on a 60-min effort, or targets that feel easy at RPE 5, both mean FTP is stale.
-
-## 2. Coggan power zones
+## 1. Zones and cadence
 
 | Zone | % FTP | Purpose |
 | --- | --- | --- |
@@ -47,7 +38,7 @@ HR lags 15–60 s behind power and drifts with heat, dehydration and fatigue.
 - Low cadence (60–75 rpm) works as "on-bike strength" for climbing torque. It does *not* replace gym strength.
 - High cadence (100–110 rpm) shifts strain from muscle to the cardiovascular system. Useful in VO2 work.
 
-## 3. Metrics
+## 2. Metrics
 
 - **NP** = 4th root of the mean of (30-s rolling power)⁴
 - **VI** = NP / AP:
@@ -67,12 +58,14 @@ HR lags 15–60 s behind power and drifts with heat, dehydration and fatigue.
   - TSB (form) = CTL − ATL
 - **TSB ranges:**
   - −10 to −30: productive training
-  - < −30: high risk
+  - < −30: heavy fatigue for most; check how they feel
   - +5 to +25: race-ready
   - > +25: detraining
 - **CTL ramp:** ≈ 3–6/week sustainable. Up to ~8/week only for short, closely monitored blocks.
 
-## 4. Analysis passes
+These ranges describe riders with months of steady logging. They say nothing about a newcomer, whose TSB near 0 is normal.
+
+## 3. Analysis passes
 
 1. **Macro:** duration, TSS, IF, NP vs AP, VI.
 2. **Compliance:** interval average power ÷ target.
@@ -90,7 +83,7 @@ HR lags 15–60 s behind power and drifts with heat, dehydration and fatigue.
    - High RPE + **suppressed** HR + low power → parasympathetic fatigue. Easy or rest for 24–48 h.
    - Low RPE + high power → fresh, or FTP has risen.
 
-## 5. Workout library
+## 4. Workout library
 
 Percentages are % FTP, written as a compact step notation (`Nx` = repeat the steps below). Convert to the athlete's platform syntax when exporting.
 
@@ -146,13 +139,13 @@ Low-cadence strength-endurance
 - 4m 55%
 ```
 
-## 6. Intensity distribution models
+## 5. Intensity distribution
 
-- **Polarized (~80/5/15):** best for > 10 h/week, with many hours available. Also fits VO2-focused blocks.
+- **Polarized (~80/5/15):** suits > 10 h/week. Also fits VO2-focused blocks.
 - **Pyramidal:** most volume in Z1, decreasing through Z2 and Z3. The most common pattern among successful endurance athletes. A good default.
 - **Sweet-spot-heavy:** for time-crunched riders (5–8 h/week). Watch for monotony and accumulated fatigue.
 
-## 7. Periodization
+## 6. Periodization
 
 | Phase | Weeks | Focus | Main intensity |
 | --- | --- | --- | --- |
@@ -161,10 +154,10 @@ Low-cadence strength-endurance
 | Peak / specialty | 2–4 | race demands, W' | race simulations, Z6–Z7 |
 | Taper | 1–2 | shed fatigue | volume −40–60%, short race-pace touches |
 
-- Use 3:1 loading:deload weeks as the standard, or 2:1 for masters and high stress. In a hybrid plan this is the shared recovery week for all sports.
+- 3:1 loading:lighter weeks is a common default, 2:1 for masters and high stress; fatigue decides. In a hybrid plan this is the shared recovery week for all sports.
 - A deload week cuts volume 30–50% and keeps one short intensity touch (e.g. 3×3′ threshold).
 
-## 8. Pacing
+## 7. Pacing
 
 | Event | Target IF | VI |
 | --- | --- | --- |
@@ -192,7 +185,7 @@ Long climbs (> 20 min) average 93–98% FTP, capped at 105%. Short climbs (2–5
 - Altitude > 1500 m: reduce FTP ~1% per 300 m.
 - Heat > 28 °C: reduce target IF 3–5% and raise sodium.
 
-## 9. Event priority and taper
+## 8. Event priority and taper
 
 - **A-race (1–3/year):** 10–14 day taper with volume −40–60% and intensity maintained. Target TSB +10 to +25.
 - **B-race:** 3–4 days of reduced volume.
@@ -204,10 +197,3 @@ Long climbs (> 20 min) average 93–98% FTP, capped at 105%. Short climbs (2–5
 - Days −7 to −3: volume −50%, short openers.
 - Day −2: rest or a very easy ride.
 - Day −1: 30–45′ with 2–3 × 1′ at race pace.
-
-**Race day:**
-
-- Meal 3–4 h before (1–4 g/kg carbohydrate).
-- 15–20′ progressive warm-up.
-- Stay disciplined in the first 10% of the race.
-- Fuel every 15–20 min.

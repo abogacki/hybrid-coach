@@ -1,10 +1,11 @@
-# Readiness & Recovery Reference
+# Readiness and recovery detail
 
-HRV method, decision rules, overreaching, illness and return to training, and recovery practice.
+For people with HRV, load or structured sessions. The readiness call in SKILL.md decides; this supplies the detail.
 
----
+## Contents
+1. Reading HRV · 2. Swaps by session · 3. Overreaching patterns · 4. Recovery practice · 5. Masters
 
-## 1. Reading HRV correctly
+## 1. Reading HRV
 
 - Use a morning rMSSD reading (or a wearable's overnight HRV), taken the same way every day.
 - Compare the **7-day rolling average** against the athlete's **normal range** (~60-day mean ± ~0.5–1 SD, or the device's own baseline band). Single-day values are noisy.
@@ -15,9 +16,9 @@ HRV method, decision rules, overreaching, illness and return to training, and re
   - A sustained rise *above* range with high fatigue and low HR response: can signal parasympathetic overreaching. Read it with RPE and performance.
 - **Triangulate.** Never act on HRV alone. Look at RHR, sleep, soreness, mood, performance and the session RPE trend.
 
-## 2. Swap rules by sport (Yellow and Red)
+## 2. Swaps by session
 
-| Planned | Yellow | Red |
+| Planned | Ease (Yellow) | Rest or easy (Red) |
 | --- | --- | --- |
 | Bike VO2 | sweet spot or 60–75′ Z2 | 30–45′ Z1 or rest |
 | Bike threshold | −1 rep or −3% | Z1 or rest |
@@ -28,21 +29,16 @@ HRV method, decision rules, overreaching, illness and return to training, and re
 
 If only the legs are flagged (soreness after lifting, or a watch's running-load or tolerance metric exceeded), swap run quality for bike quality. If systemic signals are flagged (HRV, RHR, sleep), cut intensity everywhere.
 
-## 3. Overreaching spectrum
+## 3. Overreaching patterns
 
 - **Functional overreaching:** planned. Performance dips, then rebounds after 1–2 weeks of reduced load.
 - **Non-functional overreaching (NFOR):** weeks of stagnation with mood and sleep disturbance. Needs ≥ 2 weeks of a big load reduction.
 - **Sympathetic pattern:** high RHR, insomnia, irritability. Response: 3–5 days at volume −50% with no intensity.
 - **Parasympathetic pattern:** low RHR, HR won't rise in intervals, heavy legs, very high RPE. Response: 7–14 days easy, then re-plan. Rule out underfueling (RED-S) and illness.
 
-## 4. Illness and return
+These patterns overlap and are not diagnoses. A decline lasting over 2 weeks goes to a clinician.
 
-- **Above-neck mild symptoms:** easy Z1 only, ≤ 45 min. Stop if worse.
-- **Fever, chest symptoms, body aches or GI illness:** no training.
-- **Return:** wait ≥ 24–48 h fever-free, then 2–3 easy days before any intensity. After longer illness, follow a graded return.
-- Any chest pain, palpitations or disproportionate breathlessness on return: stop and get medical evaluation.
-
-## 5. Recovery practice
+## 4. Recovery practice
 
 - **Sleep:** 7–9 h, consistent times, cool room (~18–20 °C). The most powerful recovery tool.
 - **Refuelling:** after > 90 min sessions, or between double sessions, ~1–1.2 g/kg carbohydrate plus ~0.3 g/kg protein.
@@ -51,9 +47,8 @@ If only the legs are flagged (soreness after lifting, or a watch's running-load 
 - **Heat:** sauna or hot bath after easy sessions may help plasma volume and heat acclimation. Hydrate.
 - **Life stress counts as load.** Exam weeks, travel and a new baby call for planning a 2:1 cycle or a reduced week.
 
-## 6. Female athletes and masters
+## 5. Masters
 
-- **Menstrual cycle:** the average effect of cycle phase on performance is trivial and highly individual. Track symptoms (in any cycle-tracking app) and adjust per person instead of prescribing by phase. Missing or irregular periods are a RED-S red flag and need medical review.
 - **Masters (≈ 40+):**
   - Recovery between high-intensity sessions takes longer, so prefer 2:1 loading blocks.
   - Keep heavy strength year-round (muscle and bone).

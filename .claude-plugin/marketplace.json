@@ -1,0 +1,13 @@
+{
+  "name": "hybrid-coach",
+  "owner": {
+    "name": "abogacki"
+  },
+  "plugins": [
+    {
+      "name": "hybrid-coach",
+      "source": "./",
+      "description": "Evidence-based coach for running, cycling, strength and general fitness. Sets up an athlete profile, builds plans and checks them against load and safety rules, adjusts training to real life, reviews sessions and progress, and plans fueling. Works for any age or fitness level, with or without a wearable."
+    }
+  ]
+}
