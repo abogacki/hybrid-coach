@@ -1,0 +1,19 @@
+{
+  "name": "hybrid-coach",
+  "version": "2.0.0",
+  "description": "Evidence-based coach for running, cycling, strength and general fitness. Sets up an athlete profile, builds plans and checks them against load and safety rules, adjusts training to real life, reviews sessions and progress, and plans fueling. Works for any age or fitness level, with or without a wearable.",
+  "keywords": [
+    "fitness",
+    "training",
+    "running",
+    "cycling",
+    "strength",
+    "hybrid",
+    "coaching"
+  ],
+  "author": {
+    "name": "abogacki"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/abogacki/hybrid-athlete-coach-skill"
+}
