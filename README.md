@@ -27,7 +27,11 @@ In Claude Code:
 /plugin install hybrid-coach@hybrid-coach
 ```
 
-In the Claude app, upload the packaged `.plugin` file, if your plan and organization allow it.
+In the Claude desktop app (Code tab, local sessions): add the marketplace once from a terminal with `claude plugin marketplace add abogacki/hybrid-coach`, then click **+** next to the prompt box → **Add plugins** → **hybrid-coach**, and pick the *user* scope so it works in every project.
+
+In the Claude app chat, upload the packaged `.plugin` file, if your plan and organization allow it.
+
+To work on the plugin itself, add your local clone instead: `/plugin marketplace add /path/to/hybrid-coach`.
 
 **Upgrading from 1.x:** this was a single skill cloned into `~/.claude/skills/hybrid-coach`. Remove that folder and install the plugin instead; a `git pull` there will not work any more.
 
